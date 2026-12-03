@@ -6,12 +6,14 @@ function Hero() {
       <h2>Cybersecurity Professional & Software Developer</h2>
 
       <p>
-        Building secure applications, solving technical challenges, and
-        developing practical solutions through software development,
-        cybersecurity, and modern technologies.
+        IT professional with a background in cybersecurity,
+        software development, and project management.
+        Passionate about building secure applications,
+        solving technical challenges, and continuously
+        learning new technologies.
       </p>
 
-      <button>View Projects</button>
+      <button>View My Projects</button>
     </section>
   );
 }
