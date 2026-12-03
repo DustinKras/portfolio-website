@@ -3,16 +3,20 @@ function Skills() {
     <section id="skills">
       <h2>Skills</h2>
 
-      <ul>
-        <li>Python</li>
-        <li>Java</li>
-        <li>React</li>
-        <li>TypeScript</li>
-        <li>Git & GitHub</li>
-        <li>Cybersecurity</li>
-        <li>Network Security</li>
-        <li>Project Management</li>
-      </ul>
+      <div className="skills-grid">
+        <span>Python</span>
+        <span>Java</span>
+        <span>React</span>
+        <span>TypeScript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>Cybersecurity</span>
+        <span>Information Assurance</span>
+        <span>Network Security</span>
+        <span>Project Management</span>
+      </div>
     </section>
   );
 }

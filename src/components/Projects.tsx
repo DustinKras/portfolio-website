@@ -3,26 +3,38 @@ function Projects() {
     <section id="projects">
       <h2>Projects</h2>
 
-      <div>
+      <div className="project-card">
         <h3>Portfolio Website</h3>
+
         <p>
-          Personal portfolio website built with React, TypeScript, and Vite.
+          Personal portfolio website built using React, TypeScript, and Vite.
         </p>
       </div>
 
-      <div>
+      <div className="project-card">
         <h3>Python Projects</h3>
+
         <p>
-          Collection of Python applications demonstrating programming and
-          problem-solving skills.
+          Collection of Python applications demonstrating problem-solving and
+          programming fundamentals.
         </p>
       </div>
 
-      <div>
-        <h3>Cybersecurity Projects</h3>
+      <div className="project-card">
+        <h3>Java Projects</h3>
+
         <p>
-          Security-focused projects showcasing cybersecurity knowledge and
-          practical skills.
+          Java-based applications showcasing object-oriented programming
+          concepts and software development practices.
+        </p>
+      </div>
+
+      <div className="project-card">
+        <h3>Cybersecurity Projects</h3>
+
+        <p>
+          Security-focused projects highlighting cybersecurity knowledge,
+          networking concepts, and information assurance principles.
         </p>
       </div>
     </section>
