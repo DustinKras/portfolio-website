@@ -7,7 +7,9 @@ function Projects() {
         <h3>Portfolio Website</h3>
 
         <p>
-          Personal portfolio website built using React, TypeScript, and Vite.
+          Personal portfolio website built with React, TypeScript, and Vite.
+          Designed to showcase technical skills, projects, and professional
+          experience.
         </p>
       </div>
 
@@ -15,17 +17,17 @@ function Projects() {
         <h3>Python Projects</h3>
 
         <p>
-          Collection of Python applications demonstrating problem-solving and
-          programming fundamentals.
+          Collection of Python applications demonstrating problem solving,
+          automation, data handling, and programming fundamentals.
         </p>
       </div>
 
       <div className="project-card">
-        <h3>Java Projects</h3>
+        <h3>Java Applications</h3>
 
         <p>
-          Java-based applications showcasing object-oriented programming
-          concepts and software development practices.
+          Java-based projects showcasing object-oriented programming principles,
+          data structures, and software development best practices.
         </p>
       </div>
 
@@ -33,8 +35,8 @@ function Projects() {
         <h3>Cybersecurity Projects</h3>
 
         <p>
-          Security-focused projects highlighting cybersecurity knowledge,
-          networking concepts, and information assurance principles.
+          Security-focused projects covering network security, vulnerability
+          assessment, and information assurance concepts.
         </p>
       </div>
     </section>

@@ -15,6 +15,8 @@ function Contact() {
       </p>
 
       <p>Location: Oregon, USA</p>
+
+      <p>Open to software development and cybersecurity opportunities.</p>
     </section>
   );
 }
