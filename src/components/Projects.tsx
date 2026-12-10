@@ -7,37 +7,66 @@ function Projects() {
         <h3>Portfolio Website</h3>
 
         <p>
-          Personal portfolio website built with React, TypeScript, and Vite.
+          Personal portfolio website built using React, TypeScript, and Vite.
           Designed to showcase technical skills, projects, and professional
           experience.
         </p>
+
+        <p>
+          <strong>Technologies:</strong> React, TypeScript, Vite, CSS
+        </p>
+
+        <a
+          href="https://github.com/DustinKras/portfolio-website"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on GitHub
+        </a>
       </div>
 
       <div className="project-card">
-        <h3>Python Projects</h3>
+        <h3>Secure Password Generator</h3>
 
         <p>
-          Collection of Python applications demonstrating problem solving,
-          automation, data handling, and programming fundamentals.
+          Python application that generates secure passwords with customizable
+          length, character selection, and password strength evaluation.
         </p>
+
+        <p>
+          <strong>Technologies:</strong> Python
+        </p>
+
+        <a
+          href="https://github.com/DustinKras/python-password-generator"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on GitHub
+        </a>
       </div>
 
       <div className="project-card">
-        <h3>Java Applications</h3>
+        <h3>Network Port Scanner</h3>
 
         <p>
-          Java-based projects showcasing object-oriented programming principles,
-          data structures, and software development best practices.
+          Developed a Python-based network port scanner capable of scanning
+          custom port ranges, identifying common services, and generating scan
+          reports for discovered open ports.
         </p>
-      </div>
-
-      <div className="project-card">
-        <h3>Cybersecurity Projects</h3>
 
         <p>
-          Security-focused projects covering network security, vulnerability
-          assessment, and information assurance concepts.
+          <strong>Technologies:</strong> Python, Socket Programming,
+          Networking, Cybersecurity
         </p>
+
+        <a
+          href="https://github.com/DustinKras/port-scanner"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on GitHub
+        </a>
       </div>
     </section>
   );

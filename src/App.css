@@ -118,3 +118,15 @@ nav h2 {
   text-align: left;
   padding: 4rem 0;
 }
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
