@@ -30,8 +30,8 @@ function Projects() {
 
         <p>
           Python application that generates secure passwords with customizable
-          length, character selection, and password strength evaluation.
-          Includes input validation and multiple password complexity options.
+          password length, character selection, and password strength analysis.
+          Features input validation and configurable complexity options.
         </p>
 
         <p>
@@ -51,9 +51,9 @@ function Projects() {
         <h3>Network Port Scanner</h3>
 
         <p>
-          Developed a Python-based network port scanner capable of scanning
-          custom port ranges, identifying common services, and generating scan
-          reports for discovered open ports using socket programming.
+          Developed a Python-based network port scanner that scans user-defined
+          port ranges, identifies common services, generates reports, and
+          demonstrates socket programming and networking concepts.
         </p>
 
         <p>
@@ -75,8 +75,8 @@ function Projects() {
 
         <p>
           Interactive Security+ study application featuring score tracking,
-          answer feedback, progress indicators, high-score storage, quiz
-          progression, and cybersecurity-focused practice questions.
+          answer feedback, progress indicators, high-score storage,
+          cybersecurity-focused questions, and responsive design.
         </p>
 
         <p>
@@ -97,13 +97,14 @@ function Projects() {
 
         <p>
           Object-oriented inventory management application built in Java.
-          Supports adding, searching, viewing, and removing products while
-          utilizing custom Product classes, ArrayLists, constructors,
-          encapsulation, and object-oriented programming principles.
+          Supports adding, searching, viewing, and removing inventory items
+          while utilizing custom Product classes, collections, file persistence,
+          and data storage.
         </p>
 
         <p>
-          <strong>Technologies:</strong> Java, OOP, ArrayLists, Collections
+          <strong>Technologies:</strong> Java, OOP, Collections,
+          File Handling, Data Persistence
         </p>
 
         <a
