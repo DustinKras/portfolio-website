@@ -30,7 +30,7 @@ function Projects() {
 
         <p>
           Python application that generates secure passwords with customizable
-          length, character selection, and password strength evaluation.
+          password length, character options, and password strength evaluation.
         </p>
 
         <p>
@@ -62,6 +62,29 @@ function Projects() {
 
         <a
           href="https://github.com/DustinKras/port-scanner"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on GitHub
+        </a>
+      </div>
+
+      <div className="project-card">
+        <h3>Security+ Quiz App</h3>
+
+        <p>
+          Interactive Security+ study application built with React and
+          TypeScript. Features quiz progression, score tracking, progress bars,
+          answer feedback, high score storage, and cybersecurity-focused
+          questions.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong> React, TypeScript, CSS, Local Storage
+        </p>
+
+        <a
+          href="https://github.com/DustinKras/security-plus-quiz-app"
           target="_blank"
           rel="noopener noreferrer"
         >
