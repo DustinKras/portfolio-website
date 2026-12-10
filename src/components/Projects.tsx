@@ -30,7 +30,8 @@ function Projects() {
 
         <p>
           Python application that generates secure passwords with customizable
-          password length, character options, and password strength evaluation.
+          length, character selection, and password strength evaluation.
+          Includes input validation and multiple password complexity options.
         </p>
 
         <p>
@@ -52,7 +53,7 @@ function Projects() {
         <p>
           Developed a Python-based network port scanner capable of scanning
           custom port ranges, identifying common services, and generating scan
-          reports for discovered open ports.
+          reports for discovered open ports using socket programming.
         </p>
 
         <p>
@@ -73,10 +74,9 @@ function Projects() {
         <h3>Security+ Quiz App</h3>
 
         <p>
-          Interactive Security+ study application built with React and
-          TypeScript. Features quiz progression, score tracking, progress bars,
-          answer feedback, high score storage, and cybersecurity-focused
-          questions.
+          Interactive Security+ study application featuring score tracking,
+          answer feedback, progress indicators, high-score storage, quiz
+          progression, and cybersecurity-focused practice questions.
         </p>
 
         <p>
@@ -85,6 +85,29 @@ function Projects() {
 
         <a
           href="https://github.com/DustinKras/security-plus-quiz-app"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View on GitHub
+        </a>
+      </div>
+
+      <div className="project-card">
+        <h3>Java Inventory Management System</h3>
+
+        <p>
+          Object-oriented inventory management application built in Java.
+          Supports adding, searching, viewing, and removing products while
+          utilizing custom Product classes, ArrayLists, constructors,
+          encapsulation, and object-oriented programming principles.
+        </p>
+
+        <p>
+          <strong>Technologies:</strong> Java, OOP, ArrayLists, Collections
+        </p>
+
+        <a
+          href="https://github.com/DustinKras/java-inventory-manager"
           target="_blank"
           rel="noopener noreferrer"
         >
